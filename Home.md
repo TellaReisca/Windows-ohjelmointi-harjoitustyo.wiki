@@ -8,8 +8,14 @@ Teemme tietovisan windowsille. Sovellus tulee pelaamista ja nippelitiedon kartoi
 ## Lista toiminnoista - user stories
 
 Käyttäjä voi valita haluamansa aiheen 
+
+
 Käyttäjä voi valita minkä tahansa neljästä vastauksesta
+
+
 Käyttäjä voi väärän vastauksen jälkeen aloittaa alusta 
+
+
 Käyttäjä voi jatkaa peliä käytännössä loputtomiin.
 
 
