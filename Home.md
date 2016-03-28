@@ -31,6 +31,8 @@ SQL -tietokannasta datan lukeminen.
 
 Käytämme Tatu Reijosen tekemää tietokantaa kysymysten ja vastausten näyttämiseen sovelluksessa. Samaa ennalta toteutettua kantaa käytetään myös php -kurssin harjoitustyöhön.
 
+## Mockup
+
 
 ## ![Mock up](http://student.labranet.jamk.fi/~H8827/win_harkka_mockup.png)
 
