@@ -1,3 +1,29 @@
-Welcome to the Windows-ohjelmointi-harjoitustyo wiki!
+# Specs
 
-# asdasd
+## Mihin käyttöön sovellus tulee?
+
+Teemme tietovisan windowsille. Sovellus tulee pelaamista ja nippelitiedon kartoittamista varten.
+
+
+## Lista toiminnoista - user stories
+
+Käyttäjä voi valita haluamansa aiheen 
+Käyttäjä voi valita minkä tahansa neljästä vastauksesta
+Käyttäjä voi väärän vastauksen jälkeen aloittaa alusta 
+Käyttäjä voi jatkaa peliä käytännössä loputtomiin.
+
+
+## Alustava suunnitelma käytettävistä teknologioista
+
+SQL -tietokannasta datan lukeminen.
+...
+
+
+## Tietokanta
+
+Käytämme Tatu Reijosen tekemää tietokantaa kysymysten ja vastausten näyttämiseen sovelluksessa. Samaa ennalta toteutettua kantaa käytetään myös php -kurssin harjoitustyöhön.
+
+
+## 
+
+
