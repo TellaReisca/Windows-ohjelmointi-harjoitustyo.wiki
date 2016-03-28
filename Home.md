@@ -42,9 +42,6 @@ Käytämme Tatu Reijosen tekemää tietokantaa kysymysten ja vastausten näyttä
 
 ## Arvio käytetystä ajasta
 
-Kehittäjien kokemus ja tämän hetkiset taidot huomioon ottaen:
-
-
 UI: 10 tuntia
 
 
@@ -52,5 +49,8 @@ Tietokanta: 10 tuntia
 
 
 Logiikka: 20 tuntia
+
+
+Muu(dokumentointi, kysymysten ja aihealueiden pohdinta yms.): 10 tuntia
 
 
