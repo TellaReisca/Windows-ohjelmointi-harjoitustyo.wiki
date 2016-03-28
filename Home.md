@@ -40,3 +40,17 @@ Käytämme Tatu Reijosen tekemää tietokantaa kysymysten ja vastausten näyttä
 ## ![Mock up](http://student.labranet.jamk.fi/~H8827/win_harkka_mockup.png)
 
 
+## Arvio käytetystä ajasta
+
+Kehittäjien kokemus ja tämän hetkiset taidot huomioon ottaen:
+
+
+UI: 10 tuntia
+
+
+Tietokanta: 10 tuntia
+
+
+Logiikka: 20 tuntia
+
+
