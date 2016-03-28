@@ -21,7 +21,10 @@ Käyttäjä voi jatkaa peliä käytännössä loputtomiin.
 
 ## Alustava suunnitelma käytettävistä teknologioista
 
-SQL -tietokannasta datan lukeminen.
+SQL -tietokannasta datan lukeminen
+
+
+Visual studio 2015.
 
 
 ...
