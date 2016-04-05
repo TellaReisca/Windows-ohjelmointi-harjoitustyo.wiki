@@ -34,6 +34,9 @@ Visual studio 2015.
 
 Käytämme Tatu Reijosen tekemää tietokantaa kysymysten ja vastausten näyttämiseen sovelluksessa. Samaa ennalta toteutettua kantaa käytetään myös php -kurssin harjoitustyöhön.
 
+ER-MALLI
+http://student.labranet.jamk.fi/~H8510/Ohjelmistosuunnittelu/Harkkatyo/tietovisa_er_lopullinen.png
+
 ## Mockup
 
 
