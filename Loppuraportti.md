@@ -22,6 +22,8 @@ Pisteet tallentuu tietokantaan
 
 ## Kuvaruutukaappaukset ja käyttöohje
 
+![](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/n%C3%A4s%C3%A4visa.png)
+
 ![](http://student.labranet.jamk.fi/~H8827/winharkkaruutu.png)
 
 
@@ -48,7 +50,9 @@ Kehitysideat: Mobiiliversio, ...
 ## Toteuttamiseen kulunut aika
 
 
-![](http://student.labranet.jamk.fi/~H8827/Winharkkatuntim%C3%A4%C3%A4r%C3%A4t.png)
+![](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/reiscatunnit.png)
+
+![](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/tellatunnit.png)
 
 
 Yhteensä aikaa käytetty n. 100h. 
