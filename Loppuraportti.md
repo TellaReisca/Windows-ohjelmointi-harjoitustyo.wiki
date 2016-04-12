@@ -11,14 +11,9 @@ Asennuksessa ei huomioitavaa.
 
 ### Toteutetut toiminnalliset vaatimukset
 
-Datan näyttäminen MySQL -tietokannasta
-
-
-Login
-
-
-Pisteet tallentuu tietokantaan
-
+* Datan tallennus tietokantaan
+* Datan näyttö tietokannasta
+* Datan käyttäminen pelilogiikassa (peli tietää, onko kysymys oikein vai väärin.)
 
 ## Kuvaruutukaappaukset ja käyttöohje
 
@@ -27,24 +22,26 @@ Pisteet tallentuu tietokantaan
 ![](http://student.labranet.jamk.fi/~H8827/winharkkaruutu.png)
 
 
-Sovelluksen käynnistyttyä saat sisäänkirjautumisruudun, jossa voit rekisteröityä, kirjautua sisään ja nimetä pelin. Sisäänkirjautumisruudussa on highscore myös saatavilla. 
+Sovelluksen käynnistyttyä saat login -ruudun, jossa voit rekisteröityä ja kirjautua sisään. 
 
 
-Peli alkaa ja saat heti ensimmäisen kysymyksen. Alle tulee neljä vastausta, joista yksi on oikein. Peli jatkuu siihen asti, kunnes vastaat väärin ja pisteesi tallentuu tietokantaan, jonka jälkeen nollaantuu.
-
+Kirjauduttuasi peli alkaa ja saat heti ensimmäisen kysymyksen. Alle tulee neljä vastausta, joista yksi on oikein. Peli jatkuu siihen asti, kunnes vastaat väärin ja pisteet nollaantuu, jonka jälkeen peli alkaa alusta.
 
 ## Ohjelman tarvitsemat /mukana tulevat tiedostot/tietokannat
 
-- laita tarvittaessa mukaan tietokannan luontiskriptit ja testidatan lisäysskriptit
--  Huomioitavaa käytössä
+Tietokannan luontiskriptit: http://student.labranet.jamk.fi/~H8510/Ohjelmistosuunnittelu/Harkkatyo/tietovisa_harkkatyo_luontilauseet_workbench.sql
+
+
+Lisäysskriptejä: http://student.labranet.jamk.fi/~H8510/Ohjelmistosuunnittelu/Harkkatyo/tietovisadataa.sql
 
 
 ## Tiedossa olevat ongelmat ja bugit sekä jatkokehitysideat
 
-Rekisteröitymistä ei ole, pistesysteemiä ei ole.
+* Minkä takia yhteysmerkkijono ei toimi app.configin kautta
+* Jos vastaa nopeasti kysymyksiin, joko kysymys ei vaihdu tai kyselyä ei voida suorittaa loppuun. Ei kuitenkaan kaada ohjelmaa
 
 
-Kehitysideat: Mobiiliversio, ...
+Kehitysideat: Mobiiliversio, pistetallennus, highscore, ...
 
 
 ## Toteuttamiseen kulunut aika
@@ -61,11 +58,12 @@ Yhteensä aikaa käytetty n. 100h.
 ## Mitä opittu?
 
 * Windows -ohjelmointia
-* Tietokantayhteys
+* Tietokantaa
 * Ajankäyttöä
 * Suunnittelua
 
 
 ## Piste-ehdotus
 
-20/30
+Tatu: 45/60
+Mikko: 45/60
