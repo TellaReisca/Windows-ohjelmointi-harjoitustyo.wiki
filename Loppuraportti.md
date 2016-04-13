@@ -47,9 +47,7 @@ Kehitysideat: Mobiiliversio, pistetallennus, highscore, ...
 ## Toteuttamiseen kulunut aika
 
 
-![](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/reiscatunnit.png)
-
-![](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/tellatunnit.png)
+![](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/ty%C3%B6m%C3%A4%C3%A4r%C3%A4uusi.PNG)
 
 
 Yhteensä aikaa käytetty n. 100h. 
