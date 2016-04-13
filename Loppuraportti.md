@@ -17,9 +17,9 @@ Asennuksessa ei huomioitavaa.
 
 ## Kuvaruutukaappaukset ja käyttöohje
 
-![](http://student.labranet.jamk.fi/~H8827/Ohj.suun.%20harjoitusty%C3%B6%28reisca%29/n%C3%A4s%C3%A4visa.png)
+![Login-näkymä](http://student.labranet.jamk.fi/~H8510/Ohjelmistosuunnittelu/Harkkatyo/Login_nakyma.PNG)
 
-![](http://student.labranet.jamk.fi/~H8827/winharkkaruutu.png)
+![Tietovisa-näkymä](http://student.labranet.jamk.fi/~H8510/Ohjelmistosuunnittelu/Harkkatyo/Tietovisa_nakyma.PNG)
 
 
 Sovelluksen käynnistyttyä saat login -ruudun, jossa voit rekisteröityä ja kirjautua sisään. 
