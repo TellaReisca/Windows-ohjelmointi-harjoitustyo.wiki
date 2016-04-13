@@ -66,5 +66,10 @@ Yhteensä aikaa käytetty n. 60h.
 
 ## Piste-ehdotus
 
+Kumpikin tekijä kohtasi koodatessaan useita eri ongelmia, jotka söivät työaikaa tunteja johtuen omasta kokemattomuudesta koodimaailmassa. Kuitenkin harjoitustyön tekeminen vahvisti kummankin tekijän osaamista
+laaja-alaisesti sekä tietokantojen hallitsemisessa, että itse logiikassa. Varsinkin oppituntien ulkopuolella
+opeteltu VisualStudion ja MySql-tietokannan välinen kommunikointi loi itseluottamusta. Työ jaettiin tekijöiden
+oletettujen vahvuuksien perusteella ja kumpikin on tyytyväinen toisen käyttämästä työpanoksesta projektiin. 
+
 Tatu: 45/60
 Mikko: 45/60
