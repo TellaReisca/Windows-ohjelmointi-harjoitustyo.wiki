@@ -29,6 +29,8 @@ Kirjauduttuasi peli alkaa ja saat heti ensimm√§isen kysymyksen. Alle tulee nelj√
 
 ## Ohjelman tarvitsemat /mukana tulevat tiedostot/tietokannat
 
+Tietokannan ER-malli: ![Tietovisan ER-malli](http://student.labranet.jamk.fi/~H8510/Ohjelmistosuunnittelu/Harkkatyo/Tietovisa_ER.PNG)
+
 Tietokannan luontiskriptit: http://student.labranet.jamk.fi/~H8510/Ohjelmistosuunnittelu/Harkkatyo/tietovisa_harkkatyo_luontilauseet_workbench.sql
 
 
